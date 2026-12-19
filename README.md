@@ -47,7 +47,7 @@ If `streamlit` is not recognised, run it through Python instead: `python -m stre
 
 Every page except the home page requires a login. A logged-out user is stopped and asked to log in.
 
-### Ask AI page (optional)
+### Ask AI page
 
 This page needs a free API key (for example from https://console.groq.com).
 
